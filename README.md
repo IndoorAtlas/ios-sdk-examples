@@ -8,7 +8,7 @@ There are also similar examples for [Swift](https://github.com/IndoorAtlas/ios-s
 
 * [Getting Started](#getting-started)
     * [Set up your account](#set-up-your-account)
-    * [Get started by using CocoaPods](#get-started-by-using-cocoapods)
+    * [Get started by using Swift Package Manager](#get-started-by-using-swift-package-manager)
     * [Manual IndoorAtlas framework download](#manual-indooratlas-framework-download)
 * [Features](#features)
 * [Documentation](#documentation)
@@ -24,21 +24,22 @@ There are also similar examples for [Swift](https://github.com/IndoorAtlas/ios-s
 * To enable IndoorAtlas indoor positioning in a venue, the venue needs to be fingerprinted with the [IndoorAtlas MapCreator 2](https://play.google.com/store/apps/details?id=com.indooratlas.android.apps.jaywalker) tool.
 * To start developing your own app, create an [API key](https://app.indooratlas.com/apps).
 
-### Get started by using CocoaPods
+### Get started by using Swift Package Manager
 
-Clone or download this git repository and install the project dependencies using CocoaPods (recommended):
+Clone or download this git repository and open the project in Xcode. The dependencies ([IndoorAtlas SDK](https://github.com/IndoorAtlas/ios-spm) and SVProgressHUD) are resolved automatically by Swift Package Manager (recommended):
 
 ```
 cd ios-sdk-examples/example
-pod install
-open indooratlas-ios-sdk-example.xcworkspace
+open indooratlas-ios-sdk-example.xcodeproj
 ```
+
+To add the IndoorAtlas SDK to your own project, use **File > Add Package Dependencies...** in Xcode and enter `https://github.com/IndoorAtlas/ios-spm`.
 
 Set your API keys in `ApiKeys.h`. API keys can be generated at https://app.indooratlas.com/apps
 
 ### Manual IndoorAtlas framework download
 
-If you are not using CocoaPods, the IndoorAtlas SDK framework can be downloaded and installed manually by following the steps in the [manual installation of iOS SDK](https://indooratlas.freshdesk.com/support/solutions/articles/36000092592-manual-installation-of-ios-sdk).
+If you are not using Swift Package Manager, the IndoorAtlas SDK framework can be downloaded and installed manually by following the steps in the [manual installation of iOS SDK](https://indooratlas.freshdesk.com/support/solutions/articles/36000092592-manual-installation-of-ios-sdk).
 
 ## Features
 

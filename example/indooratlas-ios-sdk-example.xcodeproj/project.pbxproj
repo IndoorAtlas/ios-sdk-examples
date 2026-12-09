@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -19,15 +19,15 @@
 		494D6CC418DC8A44004AA8E1 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 494D6CC318DC8A44004AA8E1 /* CoreGraphics.framework */; };
 		494D6CC618DC8A44004AA8E1 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 494D6CC518DC8A44004AA8E1 /* UIKit.framework */; };
 		494D6CF718DC8AB2004AA8E1 /* IndoorAtlasBundle.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 494D6CF618DC8AB2004AA8E1 /* IndoorAtlasBundle.xcassets */; };
-		494D6CF918DC8ABC004AA8E1 /* IndoorAtlas.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 494D6CF818DC8ABC004AA8E1 /* IndoorAtlas.framework */; };
 		494D6CFB18DC8B16004AA8E1 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 494D6CFA18DC8B16004AA8E1 /* CoreMotion.framework */; };
 		496E7A3023DFE07000D12DFC /* POIViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 496E7A2F23DFE07000D12DFC /* POIViewController.m */; };
 		49A11F231B2965BB0040D562 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49A11F221B2965BB0040D562 /* Security.framework */; };
 		49A11F251B2965C20040D562 /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49A11F241B2965C20040D562 /* CFNetwork.framework */; };
 		49B1A9F21B9F2E8C003D957D /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49B1A9F11B9F2E8C003D957D /* CoreLocation.framework */; };
-		513CCB2903703B630884B245 /* Pods_sdk_examples.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E1099FC281F464A5E28F4454 /* Pods_sdk_examples.framework */; };
 		654A820D1F03B189006F71D4 /* GeofenceViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 654A820C1F03B189006F71D4 /* GeofenceViewController.m */; };
 		85343E56216DD3DC00B89AFC /* AppleMapsOverlayViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 85343E54216DD3DC00B89AFC /* AppleMapsOverlayViewController.m */; };
+		A10000012D00000100AAAAAA /* IndoorAtlas in Frameworks */ = {isa = PBXBuildFile; productRef = A10000032D00000100AAAAAA /* IndoorAtlas */; };
+		A10000022D00000100AAAAAA /* SVProgressHUD in Frameworks */ = {isa = PBXBuildFile; productRef = A10000052D00000100AAAAAA /* SVProgressHUD */; };
 		BCEF21B4202B2B0B0083B732 /* MapViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = BCEF21B3202B2B0B0083B732 /* MapViewController.m */; };
 		C30C65501BD8B23700EE8340 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C30C654B1BD8B23700EE8340 /* main.m */; };
 		C30C65511BD8B23700EE8340 /* SDKDemoAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C30C654D1BD8B23700EE8340 /* SDKDemoAppDelegate.m */; };
@@ -62,15 +62,12 @@
 		494D6CC318DC8A44004AA8E1 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
 		494D6CC518DC8A44004AA8E1 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		494D6CF618DC8AB2004AA8E1 /* IndoorAtlasBundle.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = IndoorAtlasBundle.xcassets; sourceTree = "<group>"; };
-		494D6CF818DC8ABC004AA8E1 /* IndoorAtlas.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IndoorAtlas.framework; path = ../IndoorAtlas.framework; sourceTree = "<group>"; };
 		494D6CFA18DC8B16004AA8E1 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
 		496E7A2E23DFE07000D12DFC /* POIViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = POIViewController.h; path = Examples/POIViewController.h; sourceTree = "<group>"; };
 		496E7A2F23DFE07000D12DFC /* POIViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = POIViewController.m; path = Examples/POIViewController.m; sourceTree = "<group>"; };
 		49A11F221B2965BB0040D562 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
 		49A11F241B2965C20040D562 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
 		49B1A9F11B9F2E8C003D957D /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
-		5FBEB7EE734060BE5687552A /* Pods-sdk-examples.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-sdk-examples.release.xcconfig"; path = "Pods/Target Support Files/Pods-sdk-examples/Pods-sdk-examples.release.xcconfig"; sourceTree = "<group>"; };
-		60F2B605666BB6E3CA3461A0 /* Pods-sdk-examples.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-sdk-examples.debug.xcconfig"; path = "Pods/Target Support Files/Pods-sdk-examples/Pods-sdk-examples.debug.xcconfig"; sourceTree = "<group>"; };
 		654A820C1F03B189006F71D4 /* GeofenceViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = GeofenceViewController.m; path = Examples/GeofenceViewController.m; sourceTree = "<group>"; };
 		654A820E1F03B1AA006F71D4 /* GeofenceViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = GeofenceViewController.h; path = Examples/GeofenceViewController.h; sourceTree = "<group>"; };
 		85343E54216DD3DC00B89AFC /* AppleMapsOverlayViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppleMapsOverlayViewController.m; path = Examples/AppleMapsOverlayViewController.m; sourceTree = "<group>"; };
@@ -100,7 +97,6 @@
 		C39CEB341E855F5500BEEDC3 /* BackgroundViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = BackgroundViewController.m; path = Examples/BackgroundViewController.m; sourceTree = "<group>"; };
 		C3AC85111BD8B8C500E17837 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
 		C3DB3CA61BA15A4C0048FD81 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
-		E1099FC281F464A5E28F4454 /* Pods_sdk_examples.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_sdk_examples.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -120,10 +116,10 @@
 				49A11F231B2965BB0040D562 /* Security.framework in Frameworks */,
 				494D6CFB18DC8B16004AA8E1 /* CoreMotion.framework in Frameworks */,
 				494D6CC418DC8A44004AA8E1 /* CoreGraphics.framework in Frameworks */,
-				494D6CF918DC8ABC004AA8E1 /* IndoorAtlas.framework in Frameworks */,
 				494D6CC618DC8A44004AA8E1 /* UIKit.framework in Frameworks */,
 				494D6CC218DC8A44004AA8E1 /* Foundation.framework in Frameworks */,
-				513CCB2903703B630884B245 /* Pods_sdk_examples.framework in Frameworks */,
+				A10000012D00000100AAAAAA /* IndoorAtlas in Frameworks */,
+				A10000022D00000100AAAAAA /* SVProgressHUD in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -140,7 +136,6 @@
 				494D6CF018DC8AAA004AA8E1 /* Source */,
 				494D6CC018DC8A44004AA8E1 /* Frameworks */,
 				494D6CBF18DC8A44004AA8E1 /* Products */,
-				FFF83D5C7C65A62966FF9FB2 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -167,11 +162,9 @@
 				49A11F241B2965C20040D562 /* CFNetwork.framework */,
 				49A11F221B2965BB0040D562 /* Security.framework */,
 				494D6CFA18DC8B16004AA8E1 /* CoreMotion.framework */,
-				494D6CF818DC8ABC004AA8E1 /* IndoorAtlas.framework */,
 				494D6CC118DC8A44004AA8E1 /* Foundation.framework */,
 				494D6CC318DC8A44004AA8E1 /* CoreGraphics.framework */,
 				494D6CC518DC8A44004AA8E1 /* UIKit.framework */,
-				E1099FC281F464A5E28F4454 /* Pods_sdk_examples.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -233,15 +226,6 @@
 			path = src;
 			sourceTree = "<group>";
 		};
-		FFF83D5C7C65A62966FF9FB2 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				60F2B605666BB6E3CA3461A0 /* Pods-sdk-examples.debug.xcconfig */,
-				5FBEB7EE734060BE5687552A /* Pods-sdk-examples.release.xcconfig */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -249,17 +233,19 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 494D6CEA18DC8A44004AA8E1 /* Build configuration list for PBXNativeTarget "sdk-examples" */;
 			buildPhases = (
-				67A0DC4E13A8AB6D43DEBE81 /* [CP] Check Pods Manifest.lock */,
 				494D6CBA18DC8A44004AA8E1 /* Sources */,
 				494D6CBB18DC8A44004AA8E1 /* Frameworks */,
 				494D6CBC18DC8A44004AA8E1 /* Resources */,
-				8D9AAF8A84B0492F3C76802A /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = "sdk-examples";
+			packageProductDependencies = (
+				A10000032D00000100AAAAAA /* IndoorAtlas */,
+				A10000052D00000100AAAAAA /* SVProgressHUD */,
+			);
 			productName = "indooratlas-ios-sdk-example";
 			productReference = 494D6CBE18DC8A44004AA8E1 /* sdk-examples.app */;
 			productType = "com.apple.product-type.application";
@@ -279,7 +265,7 @@
 				};
 			};
 			buildConfigurationList = 494D6CB918DC8A44004AA8E1 /* Build configuration list for PBXProject "indooratlas-ios-sdk-example" */;
-			compatibilityVersion = "Xcode 3.2";
+			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -287,6 +273,10 @@
 				en,
 			);
 			mainGroup = 494D6CB518DC8A43004AA8E1;
+			packageReferences = (
+				A10000042D00000100AAAAAA /* XCRemoteSwiftPackageReference "ios-spm" */,
+				A10000062D00000100AAAAAA /* XCRemoteSwiftPackageReference "SVProgressHUD" */,
+			);
 			productRefGroup = 494D6CBF18DC8A44004AA8E1 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -308,47 +298,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		67A0DC4E13A8AB6D43DEBE81 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-sdk-examples-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		8D9AAF8A84B0492F3C76802A /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-sdk-examples/Pods-sdk-examples-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/SVProgressHUD/SVProgressHUD.framework",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IndoorAtlas/IndoorAtlas.framework/IndoorAtlas",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SVProgressHUD.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/IndoorAtlas.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-sdk-examples/Pods-sdk-examples-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		494D6CBA18DC8A44004AA8E1 /* Sources */ = {
@@ -397,7 +346,6 @@
 				COPY_PHASE_STRIP = NO;
 				ENABLE_BITCODE = NO;
 				ENABLE_TESTABILITY = YES;
-				FRAMEWORK_SEARCH_PATHS = ../;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_OPTIMIZATION_LEVEL = 0;
@@ -441,7 +389,6 @@
 				COPY_PHASE_STRIP = YES;
 				ENABLE_BITCODE = NO;
 				ENABLE_NS_ASSERTIONS = NO;
-				FRAMEWORK_SEARCH_PATHS = ../;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -460,7 +407,6 @@
 		};
 		494D6CEB18DC8A44004AA8E1 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 60F2B605666BB6E3CA3461A0 /* Pods-sdk-examples.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
@@ -469,7 +415,11 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = "sdk-examples-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.indooratlas.ios-sdk-examples";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
@@ -480,7 +430,6 @@
 		};
 		494D6CEC18DC8A44004AA8E1 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5FBEB7EE734060BE5687552A /* Pods-sdk-examples.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
@@ -489,7 +438,11 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = "sdk-examples-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.indooratlas.ios-sdk-examples";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
@@ -520,6 +473,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A10000042D00000100AAAAAA /* XCRemoteSwiftPackageReference "ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/IndoorAtlas/ios-spm";
+			requirement = {
+				kind = exactVersion;
+				version = 3.8.1;
+			};
+		};
+		A10000062D00000100AAAAAA /* XCRemoteSwiftPackageReference "SVProgressHUD" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SVProgressHUD/SVProgressHUD";
+			requirement = {
+				kind = exactVersion;
+				version = 2.3.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000032D00000100AAAAAA /* IndoorAtlas */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000042D00000100AAAAAA /* XCRemoteSwiftPackageReference "ios-spm" */;
+			productName = IndoorAtlas;
+		};
+		A10000052D00000100AAAAAA /* SVProgressHUD */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000062D00000100AAAAAA /* XCRemoteSwiftPackageReference "SVProgressHUD" */;
+			productName = SVProgressHUD;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 494D6CB618DC8A43004AA8E1 /* Project object */;
 }
